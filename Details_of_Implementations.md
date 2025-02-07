@@ -1,9 +1,19 @@
+## High Level Design
+### Frontend
 
-## Frontend
+### Signup
 
-## Signup
+### Login
 
-## Login
+### Team Creation
 
-## Team Creation
+## Low Level Design
+
+### Frontend
+
+### Signup
+
+### Login
+
+### Team Creation
 

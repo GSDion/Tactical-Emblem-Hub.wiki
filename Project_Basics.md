@@ -12,6 +12,7 @@ An overview of what each file and directory is responsible for:
 - **`requirements.txt`**: Lists the Python dependencies required for the project.
 - **`db.sqlite`**: The SQLite database file where the application's data is stored 
 	- For the development environment, SQLite will be used. In case of production env, Postgresql will be used.
+    
 To summarize:
 - The `run.py` file is placed in the root directory of the project and is used to run the Flask application. 
 	- To run app in local env: `python run.py`
